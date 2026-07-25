@@ -1,7 +1,7 @@
 %define name kde-rootactions-servicemenu
 %define oname rootactions_servicemenu
 %define version 2.9.1
-%define release %mkrel 1
+%define release 2
 
 Name: %{name}
 Version: %{version}
